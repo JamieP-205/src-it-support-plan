@@ -14,6 +14,5 @@ This is a written plan for the assignment scenario. It covers incident response,
 | Capacity | Server, storage, network and monitoring needs as staff numbers and workloads increase |
 | Security | Access controls, updates, user awareness and protection of customer information |
 | Sustainability | Equipment repair, energy efficiency, recycling and responsible disposal |
-| Planning | A network diagram and equipment-costing tables |
 
 Read the [case study](case-study.md) for the proposed approach and what would need testing before use.
