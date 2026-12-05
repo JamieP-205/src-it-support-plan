@@ -16,3 +16,7 @@ This is a written plan for the assignment scenario. It covers incident response,
 | Sustainability | Equipment repair, energy efficiency, recycling and responsible disposal |
 
 Read the [case study](case-study.md) for the proposed approach and what would need testing before use.
+
+## Licence
+
+[Creative Commons Attribution 4.0](LICENSE).
