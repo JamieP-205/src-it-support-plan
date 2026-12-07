@@ -2,6 +2,8 @@
 
 My IT support and management coursework at SRC Newry. The brief was to plan IT support for a small insurance business with 20 staff, three senior managers, PCs, tablets and five shared printers. The business needed its systems available 24 hours a day.
 
+Written for my Level 3 course at SRC Newry (2022 to 2024) and uploaded here in November 2026, so the commit history starts then.
+
 This is a written plan for the assignment scenario. It covers incident response, backups, recovery, equipment and running costs.
 
 ## What the coursework covered
